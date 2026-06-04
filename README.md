@@ -1,4 +1,5 @@
 # 🚀 Celery Tutorial for Beginner Backend Devs
+**Author:- Aryan Pandey**
 
 A beginner-friendly project demonstrating how to use **Celery**, **Redis**, and **FastAPI** to execute background tasks without blocking API requests.
 
