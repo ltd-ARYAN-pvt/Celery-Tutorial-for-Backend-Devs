@@ -10,10 +10,10 @@ def ping():
 def send_email_api():
 
     send_email_task.delay(
-        to_email="fluffyspy81268887@gmail.com",
-        username="Finance Bhai"
+        to_email="Enter an email to send",
+        username="Funny Username ;-)"
     )
 
     return {
-        "message": "Email queued"
+        "message": "Email queued Successfully!"
     }
